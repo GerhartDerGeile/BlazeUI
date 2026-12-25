@@ -1,0 +1,19 @@
+name: Feature request
+description: A component, modifier, or behavior that BlazeUI does not have yet.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: api
+    attributes:
+      label: Proposed API
+      description: Show the BlazeUI Kotlin code you would like to write.
+      render: kotlin
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Use case
+      description: What are you building and how would this help?
+    validations:
+      required: true

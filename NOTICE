@@ -1,0 +1,16 @@
+BlazeUI
+Copyright 2026 BlazeUI Contributors
+
+This product includes software licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+--------------------------------------------------------------------------------
+Third-Party Font Notice
+--------------------------------------------------------------------------------
+
+The bundled font file `blazeui/src/main/res/font/inter_variable.ttf` (unmodified
+Inter variable font, v4.001) is NOT licensed under the Apache License, Version 2.0.
+It is licensed separately under the SIL Open Font License, Version 1.1:
+
+  Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+  License text: META-INF/LICENSE-Inter-OFL.txt

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="blazeui_search_no_results">No Results</string>
+    <string name="blazeui_search_no_results_for">No Results for “%1$s”</string>
+    <string name="blazeui_search_no_results_hint">Check your spelling or try another search.</string>
+    <string name="blazeui_color_mode">Mode</string>
+    <string name="blazeui_color_grid">Grid</string>
+    <string name="blazeui_color_spectrum">Spectrum</string>
+    <string name="blazeui_color_sliders">Sliders</string>
+    <string name="blazeui_color_opacity">OPACITY</string>
+    <string name="blazeui_color_red">RED</string>
+    <string name="blazeui_color_green">GREEN</string>
+    <string name="blazeui_color_blue">BLUE</string>
+    <string name="blazeui_control_on">On</string>
+    <string name="blazeui_control_off">Off</string>
+    <string name="blazeui_control_favourites">Favorites</string>
+    <string name="blazeui_control_expand">Show more</string>
+    <string name="blazeui_media_previous">Previous track</string>
+    <string name="blazeui_media_play">Play</string>
+    <string name="blazeui_media_pause">Pause</string>
+    <string name="blazeui_media_next">Next track</string>
+    <string name="blazeui_media_position">Position</string>
+    <string name="blazeui_media_volume">Volume</string>
+    <string name="blazeui_control_edit">Edit controls</string>
+    <string name="blazeui_control_add">Add a Control</string>
+    <string name="blazeui_control_remove">Remove</string>
+    <string name="blazeui_control_up">Move up</string>
+    <string name="blazeui_control_down">Move down</string>
+    <string name="blazeui_control_left">Move left</string>
+    <string name="blazeui_control_right">Move right</string>
+    <string name="blazeui_control_resize">Change size</string>
+    <string name="blazeui_control_cells">%1$d by %2$d</string>
+    <string name="blazeui_control_page">Page %1$d</string>
+    <string name="blazeui_control_search">Search Controls</string>
+    <string name="blazeui_control_search_clear">Clear Text</string>
+    <string name="blazeui_control_search_close">Close</string>
+    <string name="blazeui_control_none">No Results</string>
+    
+    <string name="blazeui_color_hex">sRGB Hex Color #</string>
+    <string name="blazeui_decrement">Decrement</string>
+    <string name="blazeui_increment">Increment</string>
+    <string name="blazeui_date_previous_month">Previous Month</string>
+    <string name="blazeui_date_next_month">Next Month</string>
+    
+    <string name="blazeui_edit_button_edit">Edit</string>
+    <string name="blazeui_edit_button_done">Done</string>
+    
+    <string name="blazeui_date_today">Today</string>
+    <string name="blazeui_date_time_label">Time</string>
+    
+    <string name="blazeui_share_link_default">Share…</string>
+    
+    <string name="blazeui_video_play">Play</string>
+    <string name="blazeui_video_pause">Pause</string>
+    <string name="blazeui_video_backward_10">Go Backward 10 Seconds</string>
+    <string name="blazeui_video_forward_10">Go Forward 10 Seconds</string>
+    <string name="blazeui_video_position">Current position</string>
+    <string name="blazeui_delete">Delete</string>
+    <string name="blazeui_back">Back</string>
+    
+    <string name="blazeui_reorder">Reorder</string>
+    <string name="blazeui_move_up">Move up</string>
+    <string name="blazeui_move_down">Move down</string>
+    <string name="blazeui_show_sidebar">Show Sidebar</string>
+    <string name="blazeui_hide_sidebar">Hide Sidebar</string>
+    <string name="blazeui_expanded">Expanded</string>
+    <string name="blazeui_collapsed">Collapsed</string>
+    <string name="blazeui_collapsed_selection">Collapsed, %1$s selected</string>
+    <string name="blazeui_island_prompt">Search or Ask</string>
+    <string name="blazeui_island_open">Open search</string>
+    <string name="blazeui_island_microphone">Microphone</string>
+    <string name="blazeui_island_listening">Listening</string>
+    <string name="blazeui_island_thinking">Thinking</string>
+    <string name="blazeui_chat_prompt">Ask</string>
+    <string name="blazeui_chat_add">Add</string>
+    <string name="blazeui_chat_send">Send</string>
+    <string name="blazeui_chat_open">Open conversation</string>
+    <string name="blazeui_chat_name">Conversation</string>
+    <string name="blazeui_chat_expand">Expand</string>
+</resources>

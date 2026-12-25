@@ -1,0 +1,37 @@
+name: Bug report
+description: Something looks, moves, or behaves unexpectedly, or fails to build.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: Describe what you see on Android. A screenshot or screen recording helps a lot for glass and motion issues.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: Describe the expected look or behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Minimal code sample
+      description: The smallest BlazeUI code that reproduces the problem.
+      render: kotlin
+  - type: input
+    id: version
+    attributes:
+      label: BlazeUI version or commit
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: e.g. Pixel 8, Android 15
+    validations:
+      required: true
